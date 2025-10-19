@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/dawe-audio/static/css/main.85e195f9.css",
+    "main.js": "/dawe-audio/static/js/main.1354552f.js",
+    "static/js/453.1638a316.chunk.js": "/dawe-audio/static/js/453.1638a316.chunk.js",
+    "index.html": "/dawe-audio/index.html",
+    "main.85e195f9.css.map": "/dawe-audio/static/css/main.85e195f9.css.map",
+    "main.1354552f.js.map": "/dawe-audio/static/js/main.1354552f.js.map",
+    "453.1638a316.chunk.js.map": "/dawe-audio/static/js/453.1638a316.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.85e195f9.css",
+    "static/js/main.1354552f.js"
+  ]
+}
